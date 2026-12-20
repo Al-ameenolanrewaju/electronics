@@ -5,6 +5,8 @@ on:
   push:
     branches:
       - main
+      - feature/electronics-storefront
+      - chore/**
       - simplify/whatsapp-clothing-catalogue
 
 permissions:
